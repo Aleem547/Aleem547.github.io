@@ -795,12 +795,12 @@ const PROFILE = {
   short: "Aleem",
   role: "AI/ML Engineer",
   available: "Open to roles · New Delhi, India",
-  typed: ["shows its evidence.", "cites its sources.", "understands language.", "recognises faces.", "reads medical scans."],
-  charter: "Let it be known that Abdul Aleem Ansari finished school at Jamia Millia Islamia and earned his B.Tech in Computer Science and Engineering from ADGITM, GGSIPU, in 2024. He spent the summer of 2023 writing Java backend code for an e-healthcare system at DRDO, and has since built AI projects of his own, each one deployed, tested and written up.",
+  typed: ["shows its evidence.", "asks before it acts.", "cites its sources.", "understands language.", "recognises faces.", "reads medical scans."],
+  charter: "Let it be known that Abdul Aleem Ansari finished school at Jamia Millia Islamia and earned his B.Tech in Computer Science and Engineering from ADGITM, GGSIPU, in 2024. He spent the summer of 2023 building Java services for patient registration and appointment scheduling at DRDO, and has since built AI projects of his own, each one deployed, tested and written up.",
   bookIntro: "I'm a Computer Science graduate from New Delhi. I build AI projects from start to finish, from the model to the page you click on, and I like each one to explain its answers.",
-  about: "I'm Abdul Aleem Ansari, a 2024 Computer Science graduate from New Delhi. The AI I enjoy building is the kind you can check: it shows its evidence, cites its sources and gets tested honestly. So far that has meant a news fact-checker, an assistant for RBI and SEBI rules, and a face-recognition attendance system. Before those, I spent a summer as a Java backend intern at DRDO.",
+  about: "I'm Abdul Aleem Ansari, a 2024 Computer Science graduate from New Delhi. The AI I enjoy building is the kind you can check: it shows its evidence, cites its sources and gets tested honestly. So far that has meant a news fact-checker, a hospital booking agent that asks before it acts, an assistant for RBI and SEBI rules, and a face-recognition attendance system. Before those, I spent a summer as a Java backend intern at DRDO.",
   highlight: ["check", "evidence", "DRDO"],
-  stats: [["4","projects built start to finish"],["85.0%","FEVER NLI accuracy"],["672","RBI & SEBI passages searchable"],["99.38%","face-match accuracy"]],
+  stats: [["5","AI projects, code on GitHub"],["85.0%","FEVER NLI accuracy"],["672","RBI & SEBI passages searchable"],["99.38%","face-match accuracy"]],
   resume: "Abdul_Aleem_Ansari_CV.pdf",
   email: "abdulaleem5470@gmail.com",
   phone: "",
@@ -811,11 +811,11 @@ const PROFILE = {
   },
   skills: {
     "Programming": ["Python","Java","JavaScript","TypeScript","SQL","HTML","CSS"],
-    "Web & APIs": ["FastAPI","Next.js","React","REST APIs","Authentication","API integration"],
-    "AI & NLP": ["Machine learning","NLP","Transformers","DeBERTa","RAG","Agentic AI"],
+    "Web & APIs": ["FastAPI","Spring Boot","Spring AI","Next.js","React","REST APIs","JWT auth"],
+    "AI & NLP": ["Machine learning","NLP","Transformers","DeBERTa","RAG","AI agents","Tool calling"],
     "Computer vision": ["Deep learning","OpenCV","ONNX","fastai","U-Net","ResNet-50"],
-    "Retrieval & data": ["BM25","BGE","Reranking","PostgreSQL","Redis","Qdrant"],
-    "Tools & DevOps": ["Git","GitHub","Docker","AWS EC2","Vercel","Render","MLflow","CI/CD"]
+    "Retrieval & data": ["BM25","BGE","Reranking","PostgreSQL","pgvector","Redis","Qdrant"],
+    "Tools & DevOps": ["Git","GitHub","Docker","AWS EC2","Vercel","Render","MLflow","CI/CD","JUnit 5","Testcontainers"]
   },
   values: ["Answers should cite their sources", "Measure on held-out data first", "Finish the whole thing: model, API, UI, deploy", "Be honest about what it can't do"],
   learning: ["Agentic AI", "Spring AI & Ollama", "LLM evaluation", "MLOps"],
@@ -823,14 +823,14 @@ const PROFILE = {
   bookLooking: "What I'm reading about and practising at the moment.",
   // skill "specimens" for the deck in Skills: level is out of 10 (your own estimate); pat = 0 speckled, 1 glossy, 2 marbled, 3 textured
   specimens: [
-    {name:"Python", latin:"Serpens versatilis", kind:"Language", years:"All four projects", level:9, c1:"#245f41", c2:"#06110c", pat:2, use:"ML pipelines, retrieval, FastAPI services and the face-recognition worker."},
+    {name:"Python", latin:"Serpens versatilis", kind:"Language", years:"News Verifier, Regulatrace, Attendance", level:9, c1:"#245f41", c2:"#06110c", pat:2, use:"ML pipelines, retrieval, FastAPI services and the face-recognition worker."},
     {name:"FastAPI", latin:"Celeritas api", kind:"Back end", years:"News Verifier, Regulatrace", level:8, c1:"#a31c1b", c2:"#3b0a07", pat:1, use:"Authenticated verification and RAG APIs behind Caddy and Vercel."},
     {name:"Next.js", latin:"Reactus serverus", kind:"Front end", years:"News Verifier, Attendance", level:8, c1:"#f2f1ec", c2:"#111111", pat:0, use:"Auth.js sign-in, server routes and role-based dashboards."},
     {name:"Transformers", latin:"Attentio omnis", kind:"AI / NLP", years:"News Verifier", level:8, c1:"#245f41", c2:"#a31c1b", pat:2, use:"DeBERTa NLI for claim–evidence inference: 85.0% accuracy on FEVER pairs."},
     {name:"Qdrant", latin:"Vectoria quaerens", kind:"Vector DB", years:"Regulatrace, News Verifier", level:7, c1:"#a31c1b", c2:"#1a0505", pat:0, use:"Dense and BM25 indexes for 672 regulatory chunks."},
     {name:"OpenCV", latin:"Visio aperta", kind:"Computer vision", years:"Attendance system", level:8, c1:"#151515", c2:"#2f7d55", pat:3, use:"YuNet detection and SFace matching: 99.38% on Yale A comparisons."},
     {name:"Docker", latin:"Containeria portabilis", kind:"DevOps", years:"News Verifier, Regulatrace", level:7, c1:"#3f9468", c2:"#0c2a1c", pat:1, use:"Compose stacks with PostgreSQL, Redis and Qdrant; deploy on AWS EC2."},
-    {name:"Java", logoImg:"images/java.png", latin:"Coffea robusta", kind:"Language", years:"DRDO internship", level:7, c1:"#a31c1b", c2:"#f2f1ec", pat:0, use:"Backend logic for an E-Healthcare Management System at DRDO."}
+    {name:"Java", logoImg:"images/java.png", latin:"Coffea robusta", kind:"Language", years:"DRDO, E-Healthcare", level:8, c1:"#a31c1b", c2:"#f2f1ec", pat:0, use:"Spring Boot services: 26 REST endpoints with JWT, and 126 JUnit 5 tests."}
   ],
   projects: [
     { title:"Explainable News Verifier", cat:"AI / NLP", stack:["Next.js","FastAPI","DeBERTa","BM25 + BGE","Docker","AWS EC2"],
@@ -842,6 +842,15 @@ const PROFILE = {
         results:["85.0% accuracy and 0.852 macro-F1 for DeBERTa-v3-small on 16,734 held-out FEVER evidence pairs","Temperature scaling cut calibration error (ECE) from 0.127 to 0.050; at a 0.90 threshold, 95.7% of accepted predictions are correct","Hybrid retrieval with reranking raised hit@10 from 0.734 (BM25) to 0.818 on 6,616 validation queries","A named-subject guard stops evidence about a different entity from deciding a verdict"],
         challenges:"A claim about the film Rio's sequel was confidently 'refuted' by a sentence about An Inconvenient Sequel. NLI only sees text, so I added a subject-grounding guard that stops evidence about a different entity from deciding a verdict. CPU inference is kept stable with a bounded queue.",
         learned:"How to design ML output people can audit, and how to deploy a multi-service AI stack (PostgreSQL, Redis, Qdrant) across Vercel and EC2." } },
+    { title:"E-Healthcare Management System", cat:"Agentic AI", stack:["Spring Boot","Spring AI","PostgreSQL","pgvector","JWT","Testcontainers"],
+      desc:"A hospital platform where a Spring AI booking agent asks the patient to confirm every booking, and a RAG assistant answers with citations from hospital documents.", image:"blank",
+      live:"https://ehealth-psi.vercel.app", github:"https://github.com/Aleem547/ehealth-management-system", pdf:"",
+      report:{ duration:"Personal project", role:"Designer & developer", status:"Live on Vercel",
+        problem:"Letting an AI book hospital appointments on its own is risky, and patients also ask questions whose answers sit in hospital documents. The system has to be helpful in chat without ever making a booking the patient didn't confirm.",
+        approach:["26 REST endpoints in Spring Boot with JWT access control over 11 PostgreSQL tables","A database constraint makes double bookings impossible, whatever happens in the application","Plain Java rules route each patient message to the booking agent or the RAG assistant; the model only decides when a message is unclear","The Spring AI booking agent needs the patient to confirm every booking; the assistant answers from hospital documents stored in pgvector and cites them"],
+        results:["Booking agent: 54 of 54 trials passed with zero safety violations","RAG assistant: 33 of 33 cases passed; message router: 30 of 30","126 automated tests with JUnit 5 and Testcontainers"],
+        challenges:"If the language model decides everything, bookings become unpredictable. I kept routing in deterministic Java rules, asked the model only for unclear messages, and put the no-double-booking rule in the database itself.",
+        learned:"How to give an AI agent real actions safely: explicit confirmations, hard database constraints, and test trials that count safety violations, not just successes." } },
     { title:"Regulatrace", cat:"AI / RAG", stack:["React","TypeScript","FastAPI","Qdrant","Groq","PostgreSQL"],
       desc:"A chat workspace for RBI and SEBI regulations that answers with document and page citations and saves your research history.",
       image:"images/regulatrace.jpg", live:"https://regulatrace-web-8b9b4e15.vercel.app/", github:"https://github.com/Aleem547/Regulatrace", pdf:"reports/Regulatrace_Project_Report.pdf",
@@ -872,22 +881,23 @@ const PROFILE = {
   ],
   services: [
     {title:"Language & NLP", text:"Transformer models that decide whether evidence supports or refutes a claim, with confidence I calibrate and check.", stat:["85.0%","accuracy on 16,734 held-out FEVER pairs"], used:[0], tags:["DeBERTa","Transformers","MLflow"]},
-    {title:"Search that cites", text:"Hybrid search over long documents that finds the right passage and points to the exact page it came from.", stat:["92.93%","Recall@5 on RBI & SEBI questions"], used:[1,0], tags:["BM25","BGE","Qdrant"]},
-    {title:"From model to app", text:"Models wrapped in real APIs, sign-in and screens, so anyone can use them in a browser.", stat:["3","projects live online today"], used:[0,1,2], tags:["FastAPI","Next.js","React"]},
-    {title:"Computer vision", text:"Face detection and matching with privacy built in, and tumour segmentation in CT scans.", stat:["99.38%","face-match accuracy on Yale A"], used:[2,3], tags:["OpenCV","U-Net","ONNX"]},
-    {title:"Backend & data", text:"APIs, auth, databases and tests, in Python or Java. Where I started, at DRDO.", stat:["652","offline tests passing in Regulatrace"], used:[1,2], tags:["Java","PostgreSQL","Redis"]},
-    {title:"Shipping it", text:"Containers, cloud hosting and experiment tracking, so a project lives beyond my laptop.", stat:["4","cloud platforms: AWS, Vercel, Render, HF"], used:[0,1,2], tags:["Docker","AWS EC2","Vercel"]}
+    {title:"Search that cites", text:"Hybrid search over long documents that finds the right passage and points to the exact page or document it came from.", stat:["92.93%","Recall@5 on RBI & SEBI questions"], used:[2,0,1], tags:["BM25","BGE","Qdrant"]},
+    {title:"From model to app", text:"Models wrapped in real APIs, sign-in and screens, so anyone can use them in a browser.", stat:["3","projects live online today"], used:[0,1,2,3], tags:["FastAPI","Next.js","React"]},
+    {title:"Computer vision", text:"Face detection and matching with privacy built in, and tumour segmentation in CT scans.", stat:["99.38%","face-match accuracy on Yale A"], used:[3,4], tags:["OpenCV","U-Net","ONNX"]},
+    {title:"Backend & data", text:"Spring Boot and FastAPI services with JWT auth, PostgreSQL and real tests. Where I started, at DRDO.", stat:["126","automated tests in the E-Healthcare platform"], used:[1,2,3], tags:["Java","PostgreSQL","Redis"]},
+    {title:"Shipping it", text:"Containers, cloud hosting and experiment tracking, so a project lives beyond my laptop.", stat:["4","cloud platforms: AWS, Vercel, Render, HF"], used:[0,1,2,3], tags:["Docker","AWS EC2","Vercel"]}
   ],
   // the "Wins" desk: visual summaries of real records and results (kind: certificate | photo)
   papers: [
     {kind:"certificate", kicker:"ACADEMIC RECORD", head:"Bachelor of Technology", pre:"Record of", title:"Computer Science & Engineering", line:"degree completed in", issuer:"ADGITM · GGSIPU, New Delhi", date:"2024", url:""},
     {kind:"photo", title:"85.0% NLI accuracy", event:"FEVER", badge:"85.0% ACCURACY", date:"News Verifier", note:"DeBERTa-v3-small on 16,734 held-out evidence pairs, 0.852 macro-F1", url:"https://github.com/Aleem547/explainable-news-verifier"},
-    {kind:"certificate", kicker:"INTERNSHIP", head:"Java Backend Intern", pre:"Record of", title:"E-Healthcare Management System", line:"internship work on", issuer:"Defence Research and Development Organisation", date:"Jun–Jul 2023", url:""},
+    {kind:"certificate", kicker:"INTERNSHIP", head:"Java Backend Intern", pre:"Record of", title:"Patient & Appointment Services", line:"internship work on", issuer:"Defence Research and Development Organisation", date:"Jun–Jul 2023", url:""},
     {kind:"photo", title:"99.38% face match", event:"YALE A", badge:"99.38% · 160 PAIRS", date:"Attendance", note:"YuNet/SFace on subject-disjoint splits with strict checks", url:"https://github.com/Aleem547/face-recognition-attendance-system"}
   ],
   timeline: [
-    ["Recent","Independent AI & ML engineering projects","Built and deployed an explainable news verifier and a face-recognition attendance system, and adapted and deployed Regulatrace, a regulatory RAG assistant."],
-    ["Jun – Jul 2023","Java Backend Intern · DRDO","Supported an E-Healthcare Management System, implementing Java backend logic for healthcare workflows, and outlined a RAG assistant (Spring AI + Ollama) for hospital documents."],
+    ["Recent","Independent AI & ML engineering projects","Built and deployed an explainable news verifier, an e-healthcare platform with a Spring AI booking agent, and a face-recognition attendance system, and adapted and deployed Regulatrace, a regulatory RAG assistant."],
+    ["Jan – Mar 2025","Volunteer · Each One Feed One (EOFO)","Supported technology learning activities in New Delhi and explored uses of AI and digital tools in community health."],
+    ["Jun – Jul 2023","Java Backend Intern · DRDO","Developed Java services for patient registration, doctor profiles and appointment scheduling, with REST APIs, SQL queries and role-based access for patients, doctors and administrators."],
     ["2020 – 2024","B.Tech, Computer Science & Engineering · ADGITM","Affiliated to Guru Gobind Singh Indraprastha University, New Delhi."],
     ["2020","Class XII · Jamia Millia Islamia","Senior School Certificate, New Delhi."]
   ]
